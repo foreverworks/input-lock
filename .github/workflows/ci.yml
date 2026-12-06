@@ -91,4 +91,4 @@ jobs:
 
       - name: The Renovate preset and this repository's own Renovate config
         run: |
-          npx --yes --package renovate@44.257.8 -- sh -c 'renovate-config-validator --strict default.json && renovate-config-validator --strict'
+          npx --yes --package renovate@44.264.1 -- sh -c 'renovate-config-validator --strict default.json && renovate-config-validator --strict'
